@@ -25,3 +25,23 @@ Les jalons de ce projet seront :
 6. Déploiement du projet sur l'hébergement
 7. Mise en production
 8. Développement ultérieurs...
+
+# Menaces et opportunités du projet
+
+## Menaces
+
+* Évolution du périmètre du projet
+* Inadaptation au marché (produit / conditionnement / saisonnalité)
+* Sous-estimation de la charge de certaines tâches
+* Nouvelles tâches non prévues initialement
+* Complexité technique / autre
+* Absence de solution alternative ou de back-up
+
+## Opportunités
+
+* Amélioration de l'expérience utilisateur
+* Naissance d'un nouveau besoin utilisateur
+* Référencement naturel du site web
+* Ajout de publicité sur le site web
+* Ajout des réseaux sociaux sur le site web
+
