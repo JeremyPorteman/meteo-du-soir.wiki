@@ -14,3 +14,14 @@ Le périmètre du projet est assez réduit dans un premier temps. Le projet est 
 
 J'estime le cout globale du projet assez dérisoire pour un projet amené à fournir un service à une clientèle. Il ne comptabilisera que le cout de l'hébergement web et éventuellement quelques couts annexes minimaux. Ces couts prévus seront de l'ordre de 80€ (herbegement) avec une marge d'erreur de 10%.
 
+# Jalons du projet
+
+Les jalons de ce projet seront : 
+1. Ciblage du besoin, maquettage et processus métier
+2. Mise en place des outils de développement
+3. Développement de la fonctionnalité principale
+4. Mise en places des outils d'intégration et des tests
+5. Configuration de l'hébergement
+6. Déploiement du projet sur l'hébergement
+7. Mise en production
+8. Développement ultérieurs...
