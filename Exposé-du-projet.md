@@ -4,3 +4,6 @@
 
 L'objectif de ce projet est de m'exercer en tant que développeur à monter un petit projet de A à Z pour un clientèle restreinte. J'ai choisi un sujet trivial pour me concentrer sur la mise en production et le développement de fonctionnalités métier à forte valeur ajouté. Le but réel de ce projet est de faire une démonstration de mes compétences en tant qu'informaticien.
 
+## Sujet du projet
+
+Le sujet que j'ai choisie est une météo consultable sur le web uniquement concentré sur la fin de journée. Cela consiste en la mise à disposition d'un service de météo en temps réel consultable sur le web à destination d'un public intéressé. Cette météo se concentre sur la mise à disposition des données propre aux fin de journée. Ce sujet d'apparence trivial a été choisie comme excuse pour le développement et la construction du projet. L'utilisateur pourra consulter en temps réel la météo du soir selon sa zone géographique avec une interface utilisateur minimale.
