@@ -11,16 +11,23 @@ L'enjeu de ce projet est évident : la démonstration de mes capacité à l'issu
 
 # Risques et opportunités
 
+Globalement, les risques sont minimaux et les opportunités nombreuses. En effet, je ne suis pas soumis à une contractualisation qui m'obligerais à encadrer des risques potentiellement fatals au projet. D'un autre coté, cette absence de réel client m'ouvre la possibilité de développer ce projet de la manière dont je le souhaite.
+
+Néanmoins, ce manque de cadre pourrait jouer en ma défaveurs car je pourrait me perdre dans l'étendue des possibles à implémenter sur l'application.
+
 ## Risques 
 
 * Sous-estimation de la charge de certaines tâches
 * Complexité technique / autre
 * Abandon du projet pour cause de démotivation
+* Eloignement radical de l'objectif du projet par manque de cadrage
 
 ## Opportunités
 
 * Démontrer ma capacité à développer une application à destination d'un public ciblé
 * Démontrer mes compétences apprises lors de mon master MIAGE.
+* Mettre en pratiques les connaissance étudiés lors de mes études.
+* Exercer mes capacités de création.
 
 # Livrables
 
@@ -28,7 +35,7 @@ Le livrable principale sera la mise en production de l'application sur un héber
 
 # Coûts, tolérances et délais
 
-Globalement, les coûts seront minime pour ce projet (d'ampleur très réduite). Les tolérances sont réduites également car je n'ai pas de réel client avec des attentes contractualisés. Le délais pour terminer ce projet est néanmoins fixe car j'espère pouvoir livrer ce projet pour la fin de l'été 2025.
+Globalement, les coûts seront minime pour ce projet (d'ampleur très réduite). Les tolérances sont également élargis car je n'ai pas de réel client avec des attentes contractualisés. Le délais pour terminer ce projet est néanmoins fixe car j'espère pouvoir livrer ce projet pour la fin de l'été 2025.
 
 ## Coûts
 
@@ -36,6 +43,10 @@ Les coûts principaux seront composés essentiellement du coût d'hébergement a
 
 ## Tolérances
 
+Les tolérances de ce projet sont souples. Autant en termes de délais qu'en termes de couverture fonctionnelle. Les seuls critères de réussites sont la mise en production de l'application par voies accessible au public, dans les délais convenus, avec les fonctionnalités demandés. Le reste (sens du détail, originalité, etc) n'est pas controllé.
 
+Il reste néanmoins des impératifs comme : 
+* La qualité d'implémentation des fonctionnalités
+* L'optimisation de la performance de l'application
 
 # Clientèle, processus métier et équipe projet
