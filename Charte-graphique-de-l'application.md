@@ -18,7 +18,11 @@ Référence : https://fr.wikipedia.org/wiki/Synthwave
 
 # Branding
 
+C'est ici que vous retrouvez les éléments visuels distinctifs de l'application.
+
 ## Logos
+
+Pour l'occasion, j'ai rapidement créé un logo avec ses déclinaisons :
 
 <img width="51" alt="Compact Black x2" src="https://github.com/user-attachments/assets/0fee4898-a91d-42b8-8de8-600479df49fe" />
 <img width="51" alt="Compact White x2" src="https://github.com/user-attachments/assets/3fb94c6f-aa6e-410f-98f3-61c9725e70ed" />
