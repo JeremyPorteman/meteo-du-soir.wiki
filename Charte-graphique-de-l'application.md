@@ -16,6 +16,16 @@ Référence : https://fr.wikipedia.org/wiki/Synthwave
 
 [à compléter]
 
+# Branding
+
+## Logos
+
+<img width="51" alt="Compact Black x2" src="https://github.com/user-attachments/assets/0fee4898-a91d-42b8-8de8-600479df49fe" />
+<img width="51" alt="Compact White x2" src="https://github.com/user-attachments/assets/3fb94c6f-aa6e-410f-98f3-61c9725e70ed" />
+<img width="96" alt="Full Black x2" src="https://github.com/user-attachments/assets/b8da5415-9912-4b24-8f27-2a2064c3ccc1" />
+<img width="96" alt="Full White x2" src="https://github.com/user-attachments/assets/bc1faaee-6512-43e1-8f37-5b658ea28617" />
+
+
 # Inspiration
 
 ![palm-trees-7828313_640](https://github.com/user-attachments/assets/33afe47e-a1f1-45e8-a655-ffb18c490751)
